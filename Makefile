@@ -10,4 +10,4 @@ $(TARGET): $(SRCS)
 	$(CC) $(CFLAGS) $^ -o $@
 
 clean:
-	rm -f *.o
+	rm -f $(TARGET)
