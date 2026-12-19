@@ -4,7 +4,7 @@
 #include <stdint.h>
 #include "isa.h"
 
-typdef enum {
+typedef enum {
 	LOAD_OK = 0,
 	LOAD_ERR_IO,
 	LOAD_ERR_UNKNOWN_MNEMONIC,
@@ -12,13 +12,13 @@ typdef enum {
 	LOAD_ERR_PROGRAM_TOO_LONG	// > 16 bajtów
 } load_status_t;
 
-typdef struct {
+typedef struct {
 	load_status_t code;
 	int line;
 	char msg[128];
 } load_error_t;
 
-load_status_t load_program(const char *path,
+load_status_t load_program(char *path,
 			   uint8_t ram[RAM_SIZE],
 			   load_error_t *err);
 

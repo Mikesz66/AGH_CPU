@@ -1,7 +1,11 @@
 #ifndef INTERPRETER_H
 #define INTERPRETER_H
 
-typdef struct {
+#include <stdint.h>
+#include <stdio.h>
+#include "isa.h"
+
+typedef struct {
 	uint8_t pc;	// 4 bity
 	uint8_t mar;	// 4 bity
 	uint8_t ir;	// 8 bitów
@@ -13,8 +17,8 @@ typdef struct {
 	unsigned long cycles;
 } cpu_t;
 
-typdef enum {
-	STEP_OK = 0;
+typedef enum {
+	STEP_OK = 0,
 	STEP_HALTED,
 	STEP_BAD_OPCODE,
 } step_status_t;

@@ -22,6 +22,6 @@ int main(int argc, char **argv) {
 	}
 
 	cpu_reset(&cpu);
-	cpu_load_program(&cpu, image);
+	cpu_load_ram(&cpu, image);
 	// debug dalej
 }
