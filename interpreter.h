@@ -12,6 +12,7 @@ typedef struct {
 	uint8_t a, b;	// rejestry
 	uint8_t out;	// rejestr output
 	uint8_t flag_c, flag_z;
+	uint8_t step;
 	uint8_t ram[RAM_SIZE];
 	int	halted;
 	unsigned long cycles;
